@@ -1,0 +1,16 @@
+# Build output
+build/
+
+# Object files
+*.o
+*.d
+
+# Executables
+IAHIP
+*.exe
+
+# Eclipse / Momentics
+.settings/
+
+# Logs
+*.log
